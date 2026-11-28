@@ -1,0 +1,8 @@
+# Secrets and local run state — never commit these.
+.env
+out/
+out-ks/
+out-*/
+__pycache__/
+*.pyc
+.DS_Store

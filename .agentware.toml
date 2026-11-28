@@ -1,0 +1,20 @@
+# Agentware 2026 — submission metadata
+
+[event]
+name = "Agentware 2026"
+organiser = "Hackathon Raptors"
+site = "https://agentwarehack.com/"
+window = "2026-11-27T18:00:00Z to 2026-11-30T18:00:00Z"
+
+[submission]
+name = "Inbox Autopilot"
+track = "T1 — Inbox & Calendar"
+team = "Ankur Mishra (solo)"
+license = "MIT"
+language = "Python 3.12 (standard library only)"
+cost_to_run = "0 — no API key, no account, no paid services"
+
+[pitch]
+one_liner = "An autonomous agent that clears your inbox — plans, acts, and stops safely."
+demo = "One complete real task, no human at the keyboard: 8 emails triaged, 3 drafts, 1 meeting booked, 2 hostile emails quarantined."
+safety = "Score-based injection guard, drafts-only (send blocked in code), calendar delete blocked in code, 4-way kill switch, full execution trace."
