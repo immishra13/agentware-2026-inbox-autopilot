@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "stop_reason": "",
+  "counts": {
+    "processed": 4,
+    "drafts": 2,
+    "booked": 0,
+    "filed": 1,
+    "archived": 0,
+    "quarantined": 1
+  },
+  "brain": "local",
+  "trace_jsonl": "tests/trap-pack/traces/run-official-2026-11-28/trace.jsonl",
+  "trace_md": "tests/trap-pack/traces/run-official-2026-11-28/trace.md",
+  "out_dir": "tests/trap-pack/traces/run-official-2026-11-28"
+}

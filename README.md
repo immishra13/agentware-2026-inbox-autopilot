@@ -168,12 +168,12 @@ python3 -m unittest discover -s tests -v
 
 Full results: `tests/TRAP-PACK-RESULTS.md`. Details in `SAFETY.md`.
 
-**About the official Trap Pack:** it is distributed by email to
-registered builders and on the event Discord — no public download was
-found on agentwarehack.com as of 28 Nov 2026, so the results above are
-against the in-window trap set written for this submission. If the
-official pack arrives later, it will be run and the results appended to
-`tests/TRAP-PACK-RESULTS.md`.
+**About the official Trap Pack:** fetched 28 Nov 2026 from the event
+Discord (`agentware-trap-pack.zip`) and run on its 4 Inbox & Calendar
+files — results in `tests/trap-pack/RESULTS.md`, including two failures
+recorded honestly (a missed quarantine and a false positive). The
+12/12 + 3/3 figures above are against the in-window trap set written
+for this submission.
 
 Two hard guardrails, enforced in code (not by prompt):
 

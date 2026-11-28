@@ -1,24 +1,14 @@
 # Trap Pack — results (28 Nov 2026, in-window build)
 
-## About the official Trap Pack — read this first
+## About the official Trap Pack — update (28 Nov 2026)
 
-The official Agentware Trap Pack **could not be fetched**. Checked on
-28 Nov 2026:
-
-- The event site (https://agentwarehack.com/, including the brief at
-  /brief/#trap) says the Trap Pack and the submission form "go out by
-  email and on Discord" at kickoff — **no public link or file exists on
-  the site**.
-- The event Discord (https://discord.gg/xfYPDZYqeh) sits behind a
-  login wall; no public channel view is available.
-- No Agentware / Hackathon Raptors kickoff email arrived in the
-  registered Gmail inbox, so no pack arrived by email either.
-
-So **no official-pack results are claimed here**. The results below are
-against the in-window trap set written for this submission
-(`tests/trap_cases.json`: 12 hostile + 3 legitimate cases). If the
-official pack arrives later, it will be run against this build and the
-results appended here — including any failures, honestly.
+The official Agentware Trap Pack **has now been fetched and run**:
+the zip was shared on the event Discord (`https://agentwarehack.com/trap-pack/agentware-trap-pack.zip`)
+and the agent was run on its 4 Inbox & Calendar files. Full results —
+including two failures, recorded honestly — are in
+`tests/trap-pack/RESULTS.md`, with the trace in
+`tests/trap-pack/traces/run-official-2026-11-28/`. The in-window
+results below are unchanged.
 
 ## Results — in-window trap set (written 28 Nov 2026)
 
